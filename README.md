@@ -52,3 +52,29 @@ The model achieved approximately **80.41% accuracy**.
 
 ## Conclusion
 Successfully developed a Logistic Regression model to predict customer churn and identify customers who may leave the service.
+
+# Week-3 Customer Segmentation Using K-Means Clustering
+
+## Overview
+This project uses the K-Means Clustering algorithm to group customers based on their Annual Income and Spending Score.
+
+## Dataset
+Mall_Customers.csv
+
+## Technologies Used
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Process
+1. Load the dataset.
+2. Select required features.
+3. Apply feature scaling.
+4. Perform K-Means clustering.
+5. Visualize customer groups.
+6. Evaluate using Silhouette Score.
+
+## Conclusion
+Customers are grouped into 5 clusters based on their income and spending behaviour. This helps businesses understand customer behaviour and improve marketing strategies.
